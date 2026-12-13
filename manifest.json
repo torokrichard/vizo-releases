@@ -1,14 +1,14 @@
 {
- "version": "2026.12.11.5",
- "zip_sha256": "2212a19df7d8c240d4ea917c6346ce7094635ae4118939938fc3d9af28bb156c",
- "size": 43186801,
+ "version": "2026.12.13.1",
+ "zip_sha256": "2241feff068c293b26d406361d4a5c24e2221f371a15bde6a5a21f39270f0008",
+ "size": 43214980,
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/torokrichard/vizo-releases/main/releases/2026.12.11.5/Vizo-2026.12.11.5.zip",
-   "sha256": "2212a19df7d8c240d4ea917c6346ce7094635ae4118939938fc3d9af28bb156c",
-   "size": 43186801
+   "url": "https://raw.githubusercontent.com/torokrichard/vizo-releases/main/releases/2026.12.13.1/Vizo-2026.12.13.1.zip",
+   "sha256": "2241feff068c293b26d406361d4a5c24e2221f371a15bde6a5a21f39270f0008",
+   "size": 43214980
   }
  ],
- "published_utc": "2026-12-11T17:13:41+00:00",
- "signature": "wxXnFL0pyBbrWCGRJLYsZz5UxlHhYV6fnYmfbaHP6shY16gJjkzm2SB3HSHppkFfjnXWHz7wIlTbUqio99ZsCw=="
+ "published_utc": "2026-12-13T17:21:03+00:00",
+ "signature": "HaGiEWhX96IvB/CSpCIXNXHk5BSiCQHcZwdC2i0eJ5acbU5KfFjnoEaN6cximgA1ZMrf/jNSAaMd7V6BTwJ8Bg=="
 }
