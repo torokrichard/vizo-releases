@@ -1,27 +1,31 @@
-# Vizo: versiuni pentru Windows
+# Vizo: apartamente, case, terenuri și chirii, toate într-un loc
 
-Vizo adună anunțurile de apartamente de vânzare din Brașov (Storia, OLX, Publi24 și altele), le pune pe un singur rând chiar dacă apar pe mai multe site-uri și arată pentru fiecare prețul corect, semnele de negociere, costul real după renovare și naveta.
+Vizo adună anunțurile imobiliare de pe mai multe site-uri din România, pentru orice județ. Același apartament apare o singură dată, chiar dacă e pus pe trei site-uri, iar la fiecare vezi dacă prețul cerut e bun față de altele la fel.
 
-Aici sunt **doar versiunile gata de instalat**. Codul nu e public.
+**Site: [vizo-romania.vercel.app](https://vizo-romania.vercel.app/)**
 
-## Instalare
+## Cum îl instalezi
 
-1. Descarcă `Vizo-<versiune>.zip` din dosarul celei mai noi versiuni din `releases/` (sau folosește linkul direct primit). Dacă o versiune e mai mare de 45 MB, vine în bucăți `.zip.000`, `.001`… care se lipesc într-un singur zip.
-2. Dezarhivează și pornește `Vizo\Vizo.exe`. Windows poate arăta „Windows a protejat PC-ul”, pentru că aplicația nu e semnată de un editor cunoscut: alege **Mai multe informații → Rulează oricum**.
-3. Prima dată baza e goală: apasă **Actualizează** și Vizo adună anunțurile. Durează câteva minute.
+Cel mai simplu e din **[Microsoft Store](https://apps.microsoft.com/detail/9PFQTXCMLBLK?hl=ro-RO&gl=RO)**: apeși pe Instalează și atât.
 
-## Ce face și ce nu face
+Aici, pe GitHub, sunt doar versiunile pentru Windows gata făcute. Codul nu e public. Dacă vrei varianta de aici:
 
-- Rulează **doar pe calculatorul tău**. Serverul ei local răspunde numai la calculatorul tău, nu la alte site-uri.
-- Datele tale (anunțuri, notițe, statusuri, setări) stau în `%LOCALAPPDATA%\Vizo\date` și nu pleacă nicăieri.
-- **Nu pornește singură** odată cu Windows, decât dacă ceri asta.
-- **Actualizări automate și sigure:** la pornire și apoi o dată la 30 de minute, Vizo verifică `manifest.json` din acest repo. O versiune nouă se instalează doar dacă e **semnată** cu cheia autorului (Ed25519), dacă fiecare bucată are exact amprenta (sha256) din manifest și dacă e mai nouă decât cea instalată. Se aplică la următoarea pornire, iar versiunea veche rămâne pentru întoarcere.
-- Prețurile sunt **cerute** în anunțuri, nu prețuri de vânzare la notar. „Prețul corect” e o estimare față de anunțuri asemănătoare și are eroarea afișată în aplicație.
-- Folosește site-urile de anunțuri ca un vizitator obișnuit, pentru căutarea ta personală. Respectă termenii lor.
+1. Deschide [`releases`](releases), apoi dosarul cu cea mai nouă dată, și descarcă `Vizo-<versiune>.zip`.
+2. Dezarhivează și pornește `Vizo\Vizo.exe`. Windows poate arăta „Windows a protejat PC-ul”, fiindcă fișierul descărcat de aici nu are semnătura unui editor cunoscut. Alegi **Mai multe informații**, apoi **Rulează oricum**. Varianta din Microsoft Store nu are pasul ăsta.
+3. Alegi județul, ce cauți și până la ce preț. Primele anunțuri apar repede, iar restul vin pe rând.
 
-## Verificare manuală (opțional)
+## Bine de știut
 
-`manifest.json` conține `version`, amprentele sha256 ale fiecărei bucăți și ale zip-ului întreg și o semnătură Ed25519. Cheia publică e:
+- Fără Vizo Plus vezi primele 3 anunțuri la fiecare căutare și câte mai sunt. Cu Vizo Plus le vezi pe toate. Prețurile sunt pe [site](https://vizo-romania.vercel.app/#preturi).
+- Prețurile sunt cele **cerute** în anunțuri, nu cele de la notar. „Prețul bun” e o estimare față de anunțuri asemănătoare și poate greși.
+- Anunțurile, notițele și setările tale stau pe calculatorul tău, în `%LOCALAPPDATA%\Vizo\date`. Ce se trimite și când scrie în [politica de confidențialitate](https://vizo-romania.vercel.app/confidentialitate).
+- Întrebări: vizo.romania@gmail.com
+
+## Actualizări
+
+Varianta de aici se actualizează singură. Vizo citește `manifest.json` din acest loc și instalează o versiune nouă doar dacă e semnată (Ed25519), are exact amprentele sha256 din manifest și e mai nouă decât cea instalată. Se aplică la următoarea pornire, iar versiunea veche rămâne pentru întoarcere.
+
+Cheia publică, pentru cine vrea să verifice manual:
 
 ```
 mtiRBPdA3e8qOOjf8I7fnp///JYpSbA0AZitTPgzmVA=
