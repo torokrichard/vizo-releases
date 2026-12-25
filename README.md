@@ -2,7 +2,7 @@
 
 Vizo adună anunțurile imobiliare de pe mai multe site-uri din România, pentru orice județ. Același apartament apare o singură dată, chiar dacă e pus pe trei site-uri, iar la fiecare vezi dacă prețul cerut e bun față de altele la fel.
 
-**Site: [vizo-romania.vercel.app](https://vizo-romania.vercel.app/)**
+**Site: [vizoromania.ro](https://vizoromania.ro/)**
 
 ## Cum îl instalezi
 
@@ -16,9 +16,9 @@ Aici, pe GitHub, sunt doar versiunile pentru Windows gata făcute. Codul nu e pu
 
 ## Bine de știut
 
-- Fără Vizo Plus vezi primele 3 anunțuri la fiecare căutare și câte mai sunt. Cu Vizo Plus le vezi pe toate. Prețurile sunt pe [site](https://vizo-romania.vercel.app/#preturi).
+- Fără Vizo Plus vezi primele 3 anunțuri la fiecare căutare și câte mai sunt. Cu Vizo Plus le vezi pe toate. Prețurile sunt pe [site](https://vizoromania.ro/#preturi).
 - Prețurile sunt cele **cerute** în anunțuri, nu cele de la notar. „Prețul bun” e o estimare față de anunțuri asemănătoare și poate greși.
-- Anunțurile, notițele și setările tale stau pe calculatorul tău, în `%LOCALAPPDATA%\Vizo\date`. Ce se trimite și când scrie în [politica de confidențialitate](https://vizo-romania.vercel.app/confidentialitate).
+- Anunțurile, notițele și setările tale stau pe calculatorul tău, în `%LOCALAPPDATA%\Vizo\date`. Ce se trimite și când scrie în [politica de confidențialitate](https://vizoromania.ro/confidentialitate).
 - Întrebări: vizo.romania@gmail.com
 
 ## Actualizări
